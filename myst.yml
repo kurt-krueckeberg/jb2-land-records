@@ -14,9 +14,11 @@ project:
       output: exports/book.pdf
       id: book-pdf
   toc:
-    - title: Introduction
+    - file: index.md
+    
+    - file: intro/us-land-acquisitions-history.md
+      title: Introduction
       children:
-        - file: intro/us-land-acquisitions-history.md
         - file: intro/early-land-legislation.md
     - file: plss/index.md
 
