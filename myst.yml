@@ -1,0 +1,24 @@
+version: 1
+project:
+  title: Land Records
+  authors:
+    - name: Kurt Krueckeberg
+  github: kurt-krueckeberg/jb2-land-records
+  plugins:
+    - link-images.mjs
+  exclude:
+    - README.md
+  exports:
+    - format: typst
+      template: plain_typst_book
+      output: exports/book.pdf
+      id: book-pdf
+  toc:
+    - file: index.md
+    - title: Introduction
+      children:
+        - file: intro/us-land-acquisitions-history.md
+site:
+  options:
+    folders: true
+  template: book-theme
