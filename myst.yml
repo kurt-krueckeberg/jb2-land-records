@@ -17,6 +17,9 @@ project:
     - title: Introduction
       children:
         - file: intro/us-land-acquisitions-history.md
+        - file: intro/early-land-legislation.md
+    - file: plss/index.md
+
 site:
   options:
     folders: true
