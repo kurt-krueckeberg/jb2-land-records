@@ -1,4 +1,4 @@
-# Intro
+# Introduction
 
 **TODO** Work from the syllabus along with E. Wade Hone's book. The goal is to provide the background and then get into the HOWTO of
 land records. 
