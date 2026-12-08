@@ -8,7 +8,7 @@ land records.
 ```{figure} images/the-states-and-their-land-claims.png
 :class: image-override
 
-The States and Their Land Claims at Close of Revolution. From Jacques W. Redway, The Redway School History (New York: Silver, Burdett & Co., 1911). Public domain.
+The States and Their Land Claims at Close of Revolution. From Jacques W. Redway, _The Redway School History_ (New York: Silver, Burdett & Co., 1911). Public domain.
 ```
 
 This map shows the original states’ claimed boundaries extending westward
