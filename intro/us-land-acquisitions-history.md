@@ -8,9 +8,7 @@ land records.
 ```{figure} images/the-states-and-their-land-claims.png
 :class: image-override
 
-Land Claims of the Thirteen Original States in 1783. From Townsend MacCoun,
-An Historical Geography of the United States, rev. ed. (New York: Silver,
-Burdett & Co., 1901). Public domain. Digitized by HathiTrust.
+The States and Their Land Claims at Close of Revolution. From Jacques W. Redway, The Redway School History (New York: Silver, Burdett & Co., 1911). Public domain.
 ```
 
 This map shows the original states’ claimed boundaries extending westward
